@@ -1,0 +1,136 @@
+<style>
+    .ph.school-programs {
+        padding: 60px 20px;
+        background-color: #fff; /* You can adjust this background as needed */
+        text-align: center;
+    }
+
+    .ph.school-programs h2 {
+        margin-bottom: 20px;
+        color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+    }
+
+    .ph.school-programs > p {
+        margin-bottom: 40px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Adjust spacing at the bottom of the row of program cards */
+    .ph.school-programs .ph-row {
+        margin-bottom: 40px;
+    }
+
+    /* Program Card Styles */
+    .ph.school-programs .school-program {
+        position: relative;
+        overflow: hidden;
+        background: #f8f8f8;
+        padding: 20px;
+        border-radius: 8px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    /* Hover effect on individual program cards */
+    .ph.school-programs .school-program:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Image Styles for Program Cards */
+    .ph.school-programs .school-program img {
+        width: 50%;
+        margin: 0 auto;
+        height: auto;
+        border-radius: 4px;
+        margin-bottom: 15px;
+    }
+
+    /* Title inside each Program Card */
+    .ph.school-programs .school-program h3 {
+        margin-bottom: 10px;
+        color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+        font-size: 2.4rem; /* Adjust size as needed */
+        line-height: 1.2;
+    }
+
+    /* Description Text for Program Cards */
+    .ph.school-programs .school-program p {
+        font-size: var(--p);
+        margin-bottom: 20px;
+        color: var(--text-gray);
+    }
+
+    /* Responsive Tweaks if Needed */
+    /* Your grid system is handling responsiveness,
+       but here’s an example if additional tweaks are required: */
+    @media only screen and (max-width: 768px) {
+        .ph.school-programs {
+            padding: 40px 10px;
+            margin: 0 10px;
+        }
+    }
+
+</style>
+<section class="ph school-programs">
+  <div class="ph-inner-width">
+    <h2 class="header-font-700">Our Program Bundles</h2>
+    <p>
+      Explore our curated programs that cater to aspiring project managers at every stage of their career. Whether you're looking to sharpen your foundational skills or dive into advanced strategies, we have the right program for you.
+    </p>
+
+    <!-- Programs Grid -->
+    <div class="ph-row ph-flex ph-flex-row mt-40">
+      <!-- Program Card 1 -->
+      <div class="ph-col-4 ph-col-md-6 ph-col-sm-12 school-program" data-aos="fade-right">
+        <div class="corner-ribbon top-left red">8 Courses</div>
+        <div class="ph-flex ph-flex-space-between">
+          <div>
+            <img src="https://placeholder.co/512x512" alt="Project Management Fundamentals">
+            <h3>Project Management Fundamentals</h3>
+            <p>
+              Start your journey with a strong foundation in essential project management principles, perfect for beginners and those looking for a refresher.
+            </p>
+          </div>
+          <a href="#" class="ph-btn medium btn-accent">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Program Card 2 -->
+      <div class="ph-col-4 ph-col-md-6 ph-col-sm-12 school-program" data-aos="fade-down">
+        <div class="corner-ribbon top-left blue">4 Courses</div>
+        <div class="ph-flex ph-flex-space-between ">
+          <div>
+            <img src="https://placeholder.co/512x512" alt="Advanced Project Strategies">
+            <h3>Advanced Project Strategies</h3>
+            <p>
+              Take your skills to the next level with our advanced module, designed to provide you with the techniques and tactics used by industry experts.
+            </p>
+          </div>
+          <a href="#" class="ph-btn medium btn-accent">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Program Card 3 -->
+      <div class="ph-col-4 ph-col-md-6 ph-col-sm-12 school-program" data-aos="fade-left">
+        <div class="corner-ribbon top-left green">7 Courses</div>
+        <div class="ph-flex ph-flex-space-between">
+          <div>
+            <img src="https://placeholder.co/512x512" alt="Digital Tools for PM">
+            <h3>Digital Tools for PM</h3>
+            <p>
+              Learn how to maximize productivity and project success with the latest digital tools and software specifically tailored for project management.
+            </p>
+          </div>
+          <a href="#" class="ph-btn medium btn-accent">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- View All Programs CTA -->
+    <a class="ph-btn btn-secondary" href="/programs">View All Programs</a>
+  </div>
+</section>

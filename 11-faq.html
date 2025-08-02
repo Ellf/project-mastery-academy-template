@@ -1,0 +1,185 @@
+<style>
+    /* FAQ Section Container */
+    .ph.faq {
+        padding: 60px 20px;
+        background-color: #fff;
+        color: var(--dark-gray);
+        text-align: center;
+    }
+
+    /* FAQ Heading and Intro Text */
+    .ph.faq h2 {
+        margin-bottom: 20px;
+        color: var(--accent);  /* Accent color for headings */
+    }
+
+    .ph.faq p {
+        margin-bottom: 40px;
+        color: #222;
+    }
+
+    /* FAQ Card Styling */
+    .faq-card {
+        background-color: var(--primary);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        margin-bottom: 20px;
+        overflow: hidden;
+        transition: box-shadow 0.3s ease;
+    }
+
+    .faq-card:hover {
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Details and Summary Reset */
+    .faq-card details {
+        cursor: pointer;
+    }
+
+    .faq-card summary {
+        list-style: none;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        user-select: none;
+    }
+
+    /* Remove default marker for summary */
+    .faq-card summary::-webkit-details-marker {
+        display: none;
+    }
+
+    /* FAQ Question Text */
+    .faq-question-text {
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: white;
+    }
+
+    /* Toggle Icon (Chevron) */
+    .faq-toggle-icon {
+        transition: transform 0.3s ease;
+        color: white;
+    }
+
+    /* Rotate the icon when the details element is open */
+    .faq-card details[open] .faq-toggle-icon i {
+        transform: rotate(180deg);
+    }
+
+    /* FAQ Answer Container */
+    .faq-answer {
+        padding: 0 20px 20px;
+        text-align: left;
+        opacity: 0;
+        max-height: 0;
+        overflow: hidden;
+    }
+    .ph.faq .faq-answer p { color: var(--gold); }
+
+    /* When details is open, reveal the answer */
+    .faq-card details[open] .faq-answer {
+        opacity: 1;
+        max-height: 500px; /* An approximate max-height; adjust as needed */
+    }
+
+</style>
+<section class="ph faq">
+  <div class="ph-inner-width">
+    <h2>Frequently Asked Questions</h2>
+    <p>Got questions? We’ve got answers. Click on each question to learn more.</p>
+
+    <!-- FAQ Card 1 -->
+    <div class="faq-card" data-aos="fade-up">
+      <details>
+        <summary>
+          <span class="faq-question-text">What is Project Mastery Academy?</span>
+          <span class="faq-toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </summary>
+        <div class="faq-answer">
+          <p>
+            Project Mastery Academy is an institution focused on empowering professionals to become expert project managers through engaging, practical programs that blend real-world experience with innovative learning techniques.
+          </p>
+        </div>
+      </details>
+    </div>
+
+    <!-- FAQ Card 2 -->
+    <div class="faq-card" data-aos="fade-up">
+      <details>
+        <summary>
+          <span class="faq-question-text">How do I enroll in a course?</span>
+          <span class="faq-toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </summary>
+        <div class="faq-answer">
+          <p>
+            You can enroll directly through our website. Simply sign up, select the course that fits your needs, and start immediately with our flexible, self-paced learning program.
+          </p>
+        </div>
+      </details>
+    </div>
+
+    <!-- FAQ Card 3 -->
+    <div class="faq-card" data-aos="fade-up">
+      <details>
+        <summary>
+          <span class="faq-question-text">Are there any prerequisites?</span>
+          <span class="faq-toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </summary>
+        <div class="faq-answer">
+          <p>
+            Not at all. Our courses are designed to accommodate both beginners and experienced professionals looking to update or expand their project management skills.
+          </p>
+        </div>
+      </details>
+    </div>
+
+    <!-- FAQ Card 4 -->
+    <div class="faq-card" data-aos="fade-up">
+      <details>
+        <summary>
+          <span class="faq-question-text">What types of projects are covered?</span>
+          <span class="faq-toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </summary>
+        <div class="faq-answer">
+          <p>
+            Our curriculum covers a wide range of projects—from IT and construction to product development and digital marketing—ensuring you gain versatile skills applicable across industries.
+          </p>
+        </div>
+      </details>
+    </div>
+
+    <!-- FAQ Card 5 -->
+    <div class="faq-card" data-aos="fade-up">
+      <details>
+        <summary>
+          <span class="faq-question-text">Do I receive certification?</span>
+          <span class="faq-toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </summary>
+        <div class="faq-answer">
+          <p>
+            Yes. Upon successful completion of a course, you receive a certificate that validates your new skills and demonstrates your commitment to professional growth, which can boost your career prospects.
+          </p>
+        </div>
+      </details>
+    </div>
+
+    <!-- FAQ Card 6 -->
+    <div class="faq-card" data-aos="fade-up">
+      <details>
+        <summary>
+          <span class="faq-question-text">What support is available?</span>
+          <span class="faq-toggle-icon"><i class="fas fa-chevron-down"></i></span>
+        </summary>
+        <div class="faq-answer">
+          <p>
+            We offer comprehensive support—both through our online community and direct access to instructors—to help you overcome any challenges and excel in your projects.
+          </p>
+        </div>
+      </details>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,99 @@
+<style>
+    .ph.recommended-courses { background: white; padding: 60px 0; }
+    .ph.recommended-courses h2 { color: hsl(var(--primary-h), var(--primary-s), var(--primary-l)); }
+    .ph.recommended-courses .ph-best-courses { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card { position: relative; display: flex; flex-direction: column; justify-content: space-between; width: var(--course-card-width); border-radius: 8px; background: #ffffff; border: 2px solid var(--accent); padding: 6px; transition: transform 0.3s ease, box-shadow 0.3s ease; height: 100%; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card:hover { box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); transform: translateY(-5px); }
+    .ph.recommended-courses .ph-best-courses .ph-course-card p { color: #222; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card p.left { padding: 0; font-size: 14px; text-align: left; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card p.center { padding: 0; font-size: 14px; text-align: center; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card p.right { padding: 0; font-size: 14px; text-align: right; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card .ph-course-name { font-size: 20px; text-transform: uppercase; font-weight: 700; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card img { width: 100%; border-radius: 8px 8px 0 0; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card .ph-meta { padding: 2px; }
+    .ph.recommended-courses .ph-best-courses .ph-course-card .ph-price { font-size: var(--h3); color: var(--dark-gray); font-weight: 700; padding: 0 0 10px;}
+    .ph.recommended-courses .ph-best-courses .ph-course-card .ph-cats { position: absolute; top: -1px; left: 10px;  }
+    .ph.recommended-courses .ph-best-courses .ph-course-card .desc { padding: 0 15px 10px; }
+</style>
+<section class="ph recommended-courses">
+  <div class="ph-inner-width">
+    <div class="ph-best-courses">
+      <h2 class="header-font-700">Recommended Courses</h2>
+      <h3 class="header-font-400">A Selection of our Favourite Courses, Sections and Other Cool Stuff</h3>
+      <p>This section uses categories, and hides all courses except those with the 'Recommended' category.<br>This can be changed in the code to any category or set to an empty string to show all courses.</p>
+      <div class="ph-flex ph-flex-row ph-flex-wrap mt-40 ph-gap-row-20">
+        {% for course in current_school.publicly_viewable_courses | limit: 6 %}
+        <!-- limit to only the courses tagged with recommended -->
+        {% assign recommended = "ph-is-hidden" %}
+        {% for category in course.categories %}
+        {% if category.name contains "Recommended" %}
+        {% assign recommended = "" %}
+        {% endif %}
+        {% endfor %}
+        {% assign lecture_count = 0 %}
+        {% assign lecture_duration = 0 %}
+        {% for lecture_section in course.ordered_published_lecture_sections %}
+        {% for lecture in lecture_section.lectures %}
+        {% assign lecture_count = lecture_count | plus: 1 %}
+        {% if lecture.formatted_duration != "" %}
+        {% assign lecture_duration = lecture_duration | plus: lecture.duration %}
+        {% endif %}
+        {% endfor %}
+        {% if forloop.last %}
+        {% assign lecture_duration = lecture_duration | divided_by: 60 %}
+        {% endif %}
+        {% endfor %}
+
+        <a  href="{{ course.url }}" style="z-index:0;" class="{{recommended}}">
+          <div class="ph-course-card">
+            <div>
+              <div>
+                <figure>
+                  <img src="{{ course.image_url }}" />
+                </figure>
+                <div class="ph-col-12 ph-flex ph-flex-row ph-meta">
+                  <p class="ph-col-4 left">{{ lecture_count }} lectures</p>
+                  <p class="ph-col-4 center"><i class="fas fa-video"></i> {{ lecture_duration }} min </p>
+                  <p class="ph-col-4 right"><i class="fas fa-users"></i> {{ course.students }}</p>
+                </div>
+                <p class="">{{ course.author.name }}</p>
+              </div>
+              <div class="desc">
+                <p class="ph-course-name">{{ course.name }}</p>
+                {% if showAuthor == true %}
+                <p class="pb-2"><small>by <span class="{% if course.author_bio.name == featured_bio %}tag is-success{% endif %}">{{ course.author_bio.name }}</span></small></p>
+                {% endif %}
+                <p class="">{{ course.heading }}</p>
+              </div>
+            </div>
+            <div class="ph-flex ph-flex-row">
+              <div class="ph-cats">
+                {% for category in course.categories %}
+                {% if category.name contains "Recommended" %}
+                <div class="tag is-info">Recommended</div>
+                {% elsif category.name contains "Featured" %}
+                <div class="tag is-warning">Featured</div>
+                {% elsif category.name contains "Template" %}
+                <div class="tag is-success-light">Template</div>
+                {% elsif category.name contains "Theme" %}
+                <div class="tag is-danger">Theme</div>
+                {% elsif category.name contains "Course" %}
+                <div class="tag is-success">Course</div>
+                {% elsif category.name contains "Section" %}
+                <div class="tag is-info-light">Section</div>
+                {% elsif category.name contains "1.0" %}
+                <div class="tag is-danger-light">v1.0</div>
+                {% elsif category.name contains "2.0" %}
+                <div class="tag is-warning-light">v2.0</div>
+                {% endif %}
+                {% endfor %}
+              </div>
+              <div class="ph-price">{{ course.default_product.formatted_price }}</div>
+            </div>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>

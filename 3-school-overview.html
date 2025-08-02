@@ -1,0 +1,77 @@
+<style>
+    /* Scoped to elements inside .ph */
+    .ph.school-overview {
+        padding: 60px 20px;
+        background-color: #f5faff;  /* Subtle tint derived from your accent */
+    }
+
+    /* Text Content within the School Overview */
+    .ph.school-overview .ph-overview-text h2 {
+        margin-bottom: 20px;
+        color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+    }
+
+    .ph.school-overview .ph-overview-text p {
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    /* Highlights List */
+    .ph.school-overview .ph-overview-highlights {
+        list-style: none;
+        padding: 0;
+        margin-bottom: 20px;
+    }
+
+    .ph.school-overview .ph-overview-highlights li {
+        font-size: 16px;
+        margin-bottom: 10px;
+        padding-left: 20px;
+        position: relative;
+    }
+
+    /* icon */
+    .ph.school-overview i {
+        color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+    }
+
+    /* Image Styling */
+    .ph.school-overview .ph-overview-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 4px;
+    }
+
+    /* Note:
+       The responsiveness is handled via your existing .ph-row and .col-xx classes.
+       This CSS simply ensures that any new School Overview styles are scoped under .ph. */
+
+</style>
+<section class="ph school-overview">
+  <div class="ph-inner-width">
+    <div class="ph-row ph-flex ph-flex-row">
+      <!-- Text Content Column -->
+      <div class="ph-col-6 ph-col-md-12 ph-col-sm-12 ph-overview-text" data-aos="fade-right">
+        <h2 class="header-font-400">Welcome to Project Mastery Academy</h2>
+        <p class="body-font-400">
+          At Project Mastery Academy, we empower future leaders with the skills and practical insights needed to excel in the world of project management. Our diverse programs—designed by industry experts—accommodate learners at every stage of their career.
+        </p>
+        <p>
+          Whether you’re just starting out or seeking advanced certification, our flexible, self-paced courses offer an engaging and supportive learning environment.
+        </p>
+        <ul class="ph-overview-highlights">
+          <li><i class="fas fa-check-circle"></i> Expert Faculty & Industry Leaders</li>
+          <li><i class="fas fa-check-circle"></i> A Wide Range of Courses & Certifications</li>
+          <li><i class="fas fa-check-circle"></i> Interactive Learning Community</li>
+          <li><i class="fas fa-check-circle"></i> Flexible, Self-Paced Study Options</li>
+        </ul>
+        <a class="ph-btn btn-primary" href="/l/products">Discover Our Products</a>
+      </div>
+
+      <!-- Visual Content Column -->
+      <div class="ph-col-6 ph-col-md-12 ph-col-sm-12 ph-overview-image" data-aos="fade-left">
+        <img src="https://placeholder.co/1280x1280" alt="Project Mastery Academy Campus">
+      </div>
+    </div>
+  </div>
+</section>

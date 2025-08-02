@@ -1,0 +1,224 @@
+<link rel="stylesheet"  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<style>
+    .ph.testimonials { padding: 60px 0; text-align: center; }
+    .ph.testimonials .sample { position: absolute;
+        font-size: 80px;
+        color: rgba(0, 0, 0, 0.2);
+        text-align: center;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-45deg);
+    }
+    .swiper {
+        width: 100%;
+        height: 440px;
+        --swiper-navigation-sides-offset: -1px;
+        --swiper-navigation-size: 30px;
+    }
+    /* Testimonial Card Styling */
+    .testimonial-wrapper {
+        position: absolute;
+        background: #f8f8f8;     /* Light background for contrast */
+        padding: 20px;
+        margin: 20px;            /* Optional margin between cards */
+        border-radius: 8px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Make the testimonial photos circular and size them appropriately */
+    .testimonial-photo {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+        border: 2px solid #FFD700;  /* Optional gold border for a nice accent */
+    }
+
+    /* Blockquote styling for the testimonial text */
+    .testimonial-wrapper blockquote {
+        margin: 0;
+        padding: 0 10px;
+        font-style: italic;
+        color: #555;
+    }
+
+    /* Author styling */
+    .testimonial-author {
+        margin-top: 15px;
+        font-size: 1.2rem;
+        color: #333;
+    }
+
+    .testimonial-author strong {
+        display: block;
+        font-size: 1.4rem;
+        color: hsl(var(--primary-h), var(--primary-s), var(--primary-l));
+    }
+
+    .testimonial-author span {
+        font-size: 1.1rem;
+        color: #777;
+    }
+
+    /* Adjust the overall scrollbar container */
+    .swiper .swiper-scrollbar {
+        background: rgba(255, 255, 255, 0.1); /* Light transparent background for the track */
+        height: 8px;                           /* Adjust height (for horizontal scrollbar) */
+        border-radius: 4px;
+    }
+
+    /* Style the draggable scrollbar element */
+    .swiper .swiper-scrollbar-drag {
+        background: #FFD700; /* Use gold or any contrasting color */
+        border-radius: 4px;
+    }
+
+    /* Optional: adjusting hover or active states */
+    .swiper .swiper-scrollbar-drag:hover {
+        background: #FFC700;
+    }
+
+    .swiper .swiper-pagination {
+        bottom: 20px;
+    }
+</style>
+<section class="ph testimonials">
+  <div class="ph-inner-width">
+    <h2>Real Success Stories</h2>
+    <p>Discover how our transformative programs empower project management professionals to excel—one success story at a time.</p>
+    <!-- Slider main container -->
+    <div class="swiper">
+      <!-- Additional required wrapper -->
+      <div class="swiper-wrapper">
+        <!-- Slides -->
+        <div class="swiper-slide">
+          <div class="testimonial-wrapper">
+            <div class="sample">sample</div>
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Alex Photo" class="testimonial-photo">
+            <blockquote>
+              <p>"Enrolling at Project Mastery Academy was a game-changer for my career. The hands-on approach and expert guidance propelled me into a leadership role I never imagined possible."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>Alex</strong> <span>Junior Project Manager</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-wrapper">
+            <div class="sample">sample</div>
+            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Maria Photo" class="testimonial-photo">
+            <blockquote>
+              <p>"The supportive community and innovative curriculum gave me the confidence to take on challenging projects. I've grown both professionally and personally thanks to the academy’s practical insights."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>Maria</strong> <span>Senior Project Manager</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-wrapper">
+            <div class="sample">sample</div>
+            <img src="https://randomuser.me/api/portraits/men/50.jpg" alt="Jordan Photo" class="testimonial-photo">
+            <blockquote>
+              <p>"What I love most is the blend of theory and real-world practice. Every module is thoughtfully designed to prepare you for real challenges in the field of project management."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>Jordan</strong> <span>Project Coordinator</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-wrapper">
+            <div class="sample">sample</div>
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Photo" class="testimonial-photo">
+            <blockquote>
+              <p>"The courses at Project Mastery Academy not only increased my technical skills but also boosted my confidence in managing complex projects. Highly recommend to anyone looking to elevate their career."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>Emily</strong> <span>Product Manager</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="testimonial-wrapper">
+            <div class="sample">sample</div>
+            <img src="https://randomuser.me/api/portraits/men/77.jpg" alt="David Photo" class="testimonial-photo">
+            <blockquote>
+              <p>"The academy’s commitment to real-world application means that every lesson translates directly into improved performance on the job. The best investment I've made in my professional development."</p>
+            </blockquote>
+            <div class="testimonial-author">
+              <strong>David</strong> <span>Program Director</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- If we need pagination -->
+      <div class="swiper-pagination"></div>
+
+      <!-- If we need navigation buttons -->
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+
+      <!-- If we need scrollbar -->
+      <div class="swiper-scrollbar"></div>
+    </div>
+  </div>
+</section>
+<script>
+  const swiper = new Swiper('.swiper', {
+
+    slidesPerView: 3,
+    slidesPerGroup: 1,
+    spaceBetween: 20,
+    direction: 'horizontal',
+    loop: true,
+    autoplay: {
+      delay: 5000
+    },
+
+    // If we need pagination
+    pagination: {
+      el: '.swiper-pagination',
+    },
+
+    // Navigation arrows
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+
+    // And if we need scrollbar
+    scrollbar: {
+      el: '.swiper-scrollbar',
+    },
+
+    breakpoints: {
+      // when window width is >= 320px
+      320: {
+        slidesPerView: 1,
+        spaceBetween: 0
+      },
+      // when window width is >= 480px
+      480: {
+        slidesPerView: 1,
+        spaceBetween: 20
+      },
+      // when window width is >= 640px
+      640: {
+        slidesPerView: 3,
+        spaceBetween: 20
+      }
+    }
+  });
+</script>

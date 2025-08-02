@@ -1,0 +1,44 @@
+<style>
+    .ph.template-one {
+        display: flex;
+        align-items: center;
+        min-height: 800px;
+        background-size: cover;
+        background: url('data:image/svg+xml;utf8,<svg width="1440" height="320" xmlns="http://www.w3.org/2000/svg"><path fill="%23dfe6e9" fill-opacity="0.3" d="M0,96L48,101.3C96,107,192,117,288,122.7C384,128,480,128,576,117.3C672,107,768,85,864,80C960,75,1056,85,1152,112C1248,139,1344,181,1392,202.7L1440,224V320H1392C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320H0V96Z"></path></svg>') linear-gradient(135deg, #0047AB, #007AFF, #00BFFF) no-repeat center;
+        position: relative;
+    }
+    .static-anchor { position: relative; height: 800px; width: 607px; }
+    .hero-image-right { width: 600px; position: absolute; bottom: 0; }
+    .static, .soon { position: absolute; width: 372px; height: 232px; bottom: 184px; right: 126px; border: 1px solid black; border-radius: 5px; }
+    .soon { z-index: 4; pointer-events: none; }
+    .static:hover ~ .soon { display: block; }
+    p.ph-small { font-size: 12px; margin-top: 10px; }
+</style>
+<div class="ph ph-notice ph-danger">
+  <h6><span>Please Note:</span> Images, icons and illustrations are for demonstration purposes only and are not included in the theme. If you would like us to source assets, please pick the 'assets package' during checkout. </h6>
+</div>
+<!-- HOMEPAGE -->
+<!-- HERO Version 1: Site headline, description & call to action -->
+<div class="ph template-one light-theme">
+  <div class="ph-inner-width">
+    <div class="ph-row ph-flex ph-flex-row">
+      <div class="ph-col-6 ph-col-md-12 ph-col-sm-12 ph-flex" data-aos="fade-right">
+        <h5 class="">A Purple Hippo Web Studio Template</h5>
+        <h1 class="header-font-700">Master Project Management. Lead the Future!</h1>
+        <h3 class="header-font-400">Unlock your potential with our comprehensive e-learning courses designed to empower future project leaders.</h3>
+        <div class="ph-buttons">
+          <a class="ph-btn large btn-accent" href="{{checkoutLink}}"><i class="fas fa-shopping-cart"></i> Buy Now from €800!</a>
+          <p class="ph-small">Plus applicable sales tax in the EU.</p>
+          <!--<a class="ph-btn large btn-primary" href="#"><i class="fas fa-hand-pointer"></i> Self-Install</a>-->
+        </div>
+      </div>
+      <div class="ph-col-6 ph-col-md-12 ph-col-sm-12" data-aos="fade-left">
+        <div class="static-anchor">
+          <img class="hero-image-right" src="https://placeholder.co/600x841">
+          <img class="static" src="https://placeholder.co/370x230">
+          <img class="soon hidden" src="https://placeholder.co/370x230">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

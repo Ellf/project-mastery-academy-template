@@ -1,0 +1,61 @@
+<style>
+    .ph.cta {
+        position: relative; /* Needed for the pseudo-element positioning */
+        padding: 60px 20px 60px; /* Adjust top padding so the wave doesn't overlap text */
+        background: linear-gradient(135deg, #222 0%, #444 100%);
+        color: #f2f2f2;          /* Light text */
+        text-align: center;
+        overflow: hidden; /* Hide any overflow from the pseudo-element if needed */
+    }
+
+    /* Pseudo-element to add the waveform at the top */
+    .ph.cta::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 250px; /* Adjust to desired wave height */
+        background: url('data:image/svg+xml;utf8,\
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 60" preserveAspectRatio="none">\
+  <defs>\
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">\
+      <stop offset="0%" style="stop-color:%23000;stop-opacity:1" />\
+      <stop offset="100%" style="stop-color:%23333;stop-opacity:1" />\
+    </linearGradient>\
+  </defs>\
+  <path d="M0 20 C250 60 750 0 1000 40 L1000 60 L0 60 Z" fill="url(%23grad)"/>\
+</svg>') no-repeat;
+        background-size: 100% 100%;
+        z-index: 1;
+    }
+
+    /* Ensure all content inside .ph.cta sits above the wave */
+    .ph.cta > * {
+        position: relative;
+        z-index: 2;
+    }
+
+    /* CTA Text specific styles */
+    .ph.cta h2 {
+        margin-bottom: 20px;
+        color: var(--accent);
+    }
+
+    .ph.cta p {
+        margin-bottom: 30px;
+        font-size: var(--p);
+        color: var(--light-gray);;
+    }
+</style>
+<section class="ph cta">
+  <div class="ph-inner-width">
+    <h2>Ready to Elevate Your Career?</h2>
+    <p>
+      Join Project Mastery Academy today and unlock the potential of your project management skills.
+      Our expert-led programs, engaging curriculum, and interactive community can help you reach new heights.
+    </p>
+    <a class="ph-btn btn-primary" href="/signup">Get Started Now</a>
+  </div>
+</section>
+

@@ -1,0 +1,126 @@
+<style>
+    /* Membership Section */
+    .ph.membership {
+        padding: 60px 20px;
+        background-color: #f5faff;
+        text-align: center;
+    }
+
+    .ph.membership h2 {
+        margin-bottom: 20px;
+        color: var(--primary);
+    }
+
+    .ph.membership p {
+        margin-bottom: 40px;
+        color: var(--text-gray);
+    }
+
+    /* Membership Panel (Card) Styling */
+    .ph.membership .membership-panel {
+        position: relative;
+        overflow: hidden;
+        background-color: #333;
+        color: #f2f2f2;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 30px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    /* Hover state for panels */
+    .ph.membership .membership-panel:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Illustration/Image at Top of Card */
+    .ph.membership .membership-panel .membership-img {
+        width: 200px;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto 15px;
+    }
+
+    /* Panel Heading and Price */
+    .ph.membership .membership-panel h3 {
+        font-size: 2.2rem;
+        margin: 15px 0;
+        color: var(--accent);
+    }
+    .ph.membership .membership-panel .price {
+        font-size: 2rem;
+        margin: 15px 0;
+        color: #FFD700;  /* Gold for price or adjust as needed */
+    }
+    .ph.membership .membership-panel .price span {
+        font-size: 1.2rem;
+        color: #ccc;
+    }
+
+    /* List of Bullet Points */
+    .ph.membership .membership-panel .membership-bullets {
+        list-style: none;
+        padding: 0;
+        margin: 20px 0;
+        text-align: left;
+    }
+
+    .ph.membership .membership-panel .membership-bullets li {
+        margin-bottom: 10px;
+        padding-left: 20px;
+        position: relative;
+    }
+
+    .ph.membership .membership-panel .membership-bullets i { color: var(--accent); }
+</style>
+<section class="ph membership">
+  <div class="ph-inner-width">
+    <h2>Membership Plans</h2>
+    <p>Choose the plan that best suits your career path and accelerate your journey to project management mastery.</p>
+
+    <div class="ph-row ph-flex ph-flex-row ph-flex-wrap mt-40">
+      <!-- Pricing Panel 1 -->
+      <div class="ph-col-4 ph-col-md-4 ph-col-sm-12 membership-panel" data-aos="fade-right">
+        <img src="https://placeholder.co/512x512" alt="Starter Plan Illustration" class="membership-img">
+        <h3>Starter</h3>
+        <div class="price">$29<span>/month</span></div>
+        <ul class="membership-bullets">
+          <li><i class="fas fa-check-circle"></i> Access to foundational courses</li>
+          <li><i class="fas fa-check-circle"></i> Community forum access</li>
+          <li><i class="fas fa-check-circle"></i> Monthly webinars</li>
+        </ul>
+        <a class="ph-btn btn-primary" href="#">Join Now</a>
+      </div>
+
+      <!-- Pricing Panel 2 -->
+      <div class="ph-col-4 ph-col-md-4 ph-col-sm-12 membership-panel" data-aos="fade-up">
+        <div class="corner-ribbon top-right red">Most Popular</div>
+        <img src="https://placeholder.co/512x512" alt="Pro Plan Illustration" class="membership-img">
+        <h3>Pro</h3>
+        <div class="price">$49<span>/month</span></div>
+        <ul class="membership-bullets">
+          <li><i class="fas fa-check-circle"></i> Everything in Starter</li>
+          <li><i class="fas fa-check-circle"></i> Access to advanced modules</li>
+          <li><i class="fas fa-check-circle"></i> One-on-one coaching</li>
+        </ul>
+        <a class="ph-btn btn-accent" href="#">Get Started</a>
+      </div>
+
+      <!-- Pricing Panel 3 -->
+      <div class="ph-col-4 ph-col-md-4 ph-col-sm-12 membership-panel" data-aos="fade-left">
+        <div class="corner-ribbon top-right yellow">Best Value</div>
+        <img src="https://placeholder.co/512x512" alt="Enterprise Plan Illustration" class="membership-img">
+        <h3>Enterprise</h3>
+        <div class="price">$99<span>/month</span></div>
+        <ul class="membership-bullets">
+          <li><i class="fas fa-check-circle"></i> All Pro features</li>
+          <li><i class="fas fa-check-circle"></i> Customizable training programs</li>
+          <li><i class="fas fa-check-circle"></i> Dedicated support coach</li>
+        </ul>
+        <a class="ph-btn btn-secondary" href="#">Join Now</a>
+      </div>
+    </div>
+  </div>
+</section>
